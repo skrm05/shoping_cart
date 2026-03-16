@@ -1,0 +1,224 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "beauty",
+      "price": 9.99,
+      "discountPercentage": 10.48,
+      "rating": 2.56,
+      "stock": 99,
+      "thumbnail": "https://m.media-amazon.com/images/I/61HLmRuVZvL.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Eyeshadow Palette with Mirror",
+      "description": "A stylish makeup palette with multiple shades and built-in mirror, ideal for everyday and party looks.",
+      "category": "beauty",
+      "price": 12.49,
+      "discountPercentage": 8.25,
+      "rating": 4.3,
+      "stock": 120,
+      "thumbnail": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "Powder Canister",
+      "description": "Premium loose powder canister for a smooth matte finish and oil control throughout the day.",
+      "category": "beauty",
+      "price": 4.99,
+      "discountPercentage": 12.5,
+      "rating": 4.5,
+      "stock": 150,
+      "thumbnail": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "title": "Red Lipstick",
+      "description": "Highly pigmented red lipstick with smooth application and long-lasting finish.",
+      "category": "beauty",
+      "price": 7.99,
+      "discountPercentage": 9.75,
+      "rating": 4.1,
+      "stock": 80,
+      "thumbnail": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "title": "Red Nail Polish",
+      "description": "Glossy red nail polish with rich color payoff and durable wear.",
+      "category": "beauty",
+      "price": 14.99,
+      "discountPercentage": 11.2,
+      "rating": 4.7,
+      "stock": 65,
+      "thumbnail": "https://m.media-amazon.com/images/I/51QpKDl+kEL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Calvin Klein CK One",
+      "description": "A refreshing and timeless fragrance suitable for everyday use.",
+      "category": "beauty",
+      "price": 6.49,
+      "discountPercentage": 7.9,
+      "rating": 4.0,
+      "stock": 110,
+      "thumbnail": "https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 7,
+      "title": "Chanel Coco Noir Eau De",
+      "description": "Elegant and luxurious perfume with a bold, modern scent profile.",
+      "category": "beauty",
+      "price": 15.99,
+      "discountPercentage": 6.4,
+      "rating": 4.8,
+      "stock": 70,
+      "thumbnail": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 8,
+      "title": "Dior J'adore",
+      "description": "Iconic fragrance with floral notes and long-lasting premium aroma.",
+      "category": "beauty",
+      "price": 8.75,
+      "discountPercentage": 13.1,
+      "rating": 4.4,
+      "stock": 95,
+      "thumbnail": "https://images.unsplash.com/photo-1585232351009-aa87416fca90?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 9,
+      "title": "Dolce Shine Eau de",
+      "description": "Fresh and vibrant perfume for a youthful and elegant fragrance experience.",
+      "category": "beauty",
+      "price": 5.99,
+      "discountPercentage": 10.0,
+      "rating": 3.9,
+      "stock": 130,
+      "thumbnail": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 10,
+      "title": "Gucci Bloom Eau de",
+      "description": "Luxury floral perfume with a sophisticated and modern feminine scent.",
+      "category": "beauty",
+      "price": 9.49,
+      "discountPercentage": 8.8,
+      "rating": 4.2,
+      "stock": 85,
+      "thumbnail": "https://images.unsplash.com/photo-1557170334-a9632e77c6e4?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 11,
+      "title": "iPhone 9",
+      "description": "A premium smartphone with stylish design, solid performance, and good camera quality.",
+      "category": "smartphones",
+      "price": 799.99,
+      "discountPercentage": 5.5,
+      "rating": 4.9,
+      "stock": 25,
+      "thumbnail": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 12,
+      "title": "iPhone X",
+      "description": "Flagship smartphone with powerful chipset, premium build, and smooth user experience.",
+      "category": "smartphones",
+      "price": 749.99,
+      "discountPercentage": 6.75,
+      "rating": 4.8,
+      "stock": 30,
+      "thumbnail": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 13,
+      "title": "Samsung Universe 9",
+      "description": "High-end Android smartphone with vibrant display and strong all-round performance.",
+      "category": "smartphones",
+      "price": 499.99,
+      "discountPercentage": 9.5,
+      "rating": 4.6,
+      "stock": 40,
+      "thumbnail": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 14,
+      "title": "OPPOF19",
+      "description": "Mid-range smartphone with attractive design, long battery life, and fast charging.",
+      "category": "smartphones",
+      "price": 299.99,
+      "discountPercentage": 11.3,
+      "rating": 4.3,
+      "stock": 60,
+      "thumbnail": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 15,
+      "title": "Huawei P30",
+      "description": "Stylish smartphone with solid camera system and premium feel.",
+      "category": "smartphones",
+      "price": 249.99,
+      "discountPercentage": 10.9,
+      "rating": 4.1,
+      "stock": 55,
+      "thumbnail": "https://www.gizmochina.com/wp-content/uploads/2019/03/huawei_p30_pro.png"
+    },
+    {
+      "id": 16,
+      "title": "MacBook Pro",
+      "description": "Powerful laptop for developers, designers, and professionals with premium build quality.",
+      "category": "laptops",
+      "price": 699.99,
+      "discountPercentage": 7.5,
+      "rating": 4.4,
+      "stock": 18,
+      "thumbnail": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 17,
+      "title": "Samsung Galaxy Book",
+      "description": "Lightweight productivity laptop suitable for coding, office work, and multimedia tasks.",
+      "category": "laptops",
+      "price": 649.99,
+      "discountPercentage": 8.1,
+      "rating": 4.2,
+      "stock": 20,
+      "thumbnail": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 18,
+      "title": "Microsoft Surface Laptop 4",
+      "description": "Slim and elegant laptop with touchscreen display and strong everyday performance.",
+      "category": "laptops",
+      "price": 599.99,
+      "discountPercentage": 9.0,
+      "rating": 4.5,
+      "stock": 22,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNut6NxO4necWl51xYoHJpR_XqDpxiaOJQ6w&s"
+    },
+    {
+      "id": 19,
+      "title": "Infinix INBOOK",
+      "description": "Budget-friendly laptop with sleek design and reliable performance for students and developers.",
+      "category": "laptops",
+      "price": 39.99,
+      "discountPercentage": 15.2,
+      "rating": 4.0,
+      "stock": 140,
+      "thumbnail": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=600&auto=format&fit=crop"
+    },
+    {
+      "id": 20,
+      "title": "HP Pavilion 15-DK1056WM",
+      "description": "A solid laptop choice for development, productivity, and light gaming.",
+      "category": "laptops",
+      "price": 119.99,
+      "discountPercentage": 10.7,
+      "rating": 4.7,
+      "stock": 35,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlWbDodnMkfDBuG8jrcehRZQUwYUqz3SBahg&s"
+    }
+  ]
+}
